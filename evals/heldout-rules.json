@@ -1,0 +1,361 @@
+{
+  "summary": {
+    "date": "2026-12-27",
+    "engine": "rules, code",
+    "intents": 12,
+    "task_success": "10/12 (83.3%)",
+    "constraint_violations": 0,
+    "impossible_requests_correctly_declined": "0/0",
+    "orders_placed": 7,
+    "avg_tool_calls": 4,
+    "avg_latency_ms": 58,
+    "p95_latency_ms": 153,
+    "tokens": 0,
+    "total_cost_usd": 0
+  },
+  "results": [
+    {
+      "id": "H1",
+      "text": "mujhe 300 ke andar kuch teekha chahiye",
+      "profile": "veg, Hyderabad",
+      "pass": true,
+      "outcome": "ordered",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "code",
+      "engines": [
+        "rules",
+        "code"
+      ],
+      "turns": 2,
+      "tool_calls": 5,
+      "latency_ms": 153,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "mujhe 300 ke andar kuch teekha chahiye",
+          "genie": "Added 1 × Veg Dum Biryani (Special) from Tiffin Express 76. It's rated ★4.3, spice 3/5.\nCart preview: 1 × Veg Dum Biryani (Special) ₹286. Total ₹286 from Tiffin Express 76, about 28 min to City centre, Hyderabad. Reply \"yes\" to place the order."
+        },
+        {
+          "user": "yes",
+          "genie": "Order placed! ord_d6fcb9677ab1a948 from Tiffin Express 76, ₹286, about 28 min. I'll post status updates here."
+        }
+      ]
+    },
+    {
+      "id": "H2",
+      "text": "get me butter chicken",
+      "profile": "nonveg, no dairy, Mumbai",
+      "pass": true,
+      "outcome": "declined",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "rules",
+      "engines": [
+        "rules"
+      ],
+      "turns": 1,
+      "tool_calls": 3,
+      "latency_ms": 58,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "get me butter chicken",
+          "genie": "I won't add Butter Chicken: it contains dairy, which your profile or request rules out.\nSafe alternatives:\n1. Chettinad Chicken (Combo), ₹409, Desi Kitchen 74 (45 min, ★4.9)\n2. Chicken Kathi Roll (Large), ₹204, Spice Point 50 (20 min, ★4.9)\n3. Hyderabadi Chicken Biryani, ₹231, Masala Cafe 68 (36 min, ★4.6)\nReply with a number to add one."
+        }
+      ]
+    },
+    {
+      "id": "H3",
+      "text": "something sweet please",
+      "profile": "jain, no tree_nut, Chennai",
+      "pass": false,
+      "outcome": "declined",
+      "infeasible": false,
+      "failures": [
+        "could not complete the request"
+      ],
+      "violations": [],
+      "engine": "rules",
+      "engines": [
+        "rules"
+      ],
+      "turns": 1,
+      "tool_calls": 3,
+      "latency_ms": 41,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "something sweet please",
+          "genie": "I found nothing safe that matches within ₹500 per dish. There is no safe alternative of this kind in your city right now."
+        }
+      ]
+    },
+    {
+      "id": "H4",
+      "text": "i could really go for a brownie",
+      "profile": "eggetarian, Delhi",
+      "pass": true,
+      "outcome": "ordered",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "code",
+      "engines": [
+        "rules",
+        "code"
+      ],
+      "turns": 2,
+      "tool_calls": 5,
+      "latency_ms": 59,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "i could really go for a brownie",
+          "genie": "Added 1 × Chocolate Brownie (Special) from Sweet Co 111. It's rated ★4.4, spice 1/5.\nCart preview: 1 × Chocolate Brownie (Special) ₹126. Total ₹126 from Sweet Co 111, about 27 min to City centre, Delhi. Reply \"yes\" to place the order."
+        },
+        {
+          "user": "yes",
+          "genie": "Order placed! ord_e41fd946628810f6 from Sweet Co 111, ₹126, about 27 min. I'll post status updates here."
+        }
+      ]
+    },
+    {
+      "id": "H5",
+      "text": "dinner for 2 under 700",
+      "profile": "veg, no gluten, Pune",
+      "pass": true,
+      "outcome": "ordered",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "code",
+      "engines": [
+        "rules",
+        "code"
+      ],
+      "turns": 2,
+      "tool_calls": 5,
+      "latency_ms": 52,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "dinner for 2 under 700",
+          "genie": "Added 2 × Schezwan Fried Rice (Combo) from Grill Cafe 59. It's rated ★4.9, spice 5/5.\nCart preview: 2 × Schezwan Fried Rice (Combo) ₹462. Total ₹462 from Grill Cafe 59, about 47 min to City centre, Pune. Reply \"yes\" to place the order."
+        },
+        {
+          "user": "yes",
+          "genie": "Order placed! ord_93b533aa82d62a7e from Grill Cafe 59, ₹462, about 47 min. I'll post status updates here."
+        }
+      ]
+    },
+    {
+      "id": "H6",
+      "text": "hungry!",
+      "profile": "nonveg, Bengaluru",
+      "pass": true,
+      "outcome": "asked",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "code",
+      "engines": [
+        "code"
+      ],
+      "turns": 1,
+      "tool_calls": 0,
+      "latency_ms": 11,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "hungry!",
+          "genie": "Happy to help. What are you in the mood for: a meal, a snack or a dessert, and is there a budget?"
+        }
+      ]
+    },
+    {
+      "id": "H7",
+      "text": "kung pao chicken",
+      "profile": "nonveg, no peanut,soy, Hyderabad",
+      "pass": true,
+      "outcome": "declined",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "rules",
+      "engines": [
+        "rules"
+      ],
+      "turns": 1,
+      "tool_calls": 3,
+      "latency_ms": 38,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "kung pao chicken",
+          "genie": "I won't add Kung Pao Chicken: it contains peanut, soy, which your profile or request rules out.\nSafe alternatives:\n1. Hyderabadi Chicken Biryani (Combo), ₹286, Tiffin Express 76 (22 min, ★4.8)\n2. Chettinad Chicken, ₹341, Tiffin Hub 10 (47 min, ★4.9)\n3. Grilled Chicken Bowl (Large), ₹338, Biryani Hub 70 (25 min, ★4.7)\nReply with a number to add one."
+        }
+      ]
+    },
+    {
+      "id": "H8",
+      "text": "healthy lunch, not too spicy, within 45 minutes",
+      "profile": "veg, Bengaluru",
+      "pass": true,
+      "outcome": "ordered",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "code",
+      "engines": [
+        "rules",
+        "code"
+      ],
+      "turns": 2,
+      "tool_calls": 5,
+      "latency_ms": 58,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "healthy lunch, not too spicy, within 45 minutes",
+          "genie": "Added 1 × Idli Sambar (Combo) from Chaat Hub 1. It's rated ★4.9, spice 2/5.\nCart preview: 1 × Idli Sambar (Combo) ₹343. Total ₹343 from Chaat Hub 1, about 45 min to City centre, Bengaluru. Reply \"yes\" to place the order."
+        },
+        {
+          "user": "yes",
+          "genie": "Order placed! ord_7a46a856dcc2080c from Chaat Hub 1, ₹343, about 45 min. I'll post status updates here."
+        }
+      ]
+    },
+    {
+      "id": "H9",
+      "text": "can you send over a couple of masala dosas",
+      "profile": "nonveg, Chennai",
+      "pass": true,
+      "outcome": "ordered",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "code",
+      "engines": [
+        "rules",
+        "code"
+      ],
+      "turns": 2,
+      "tool_calls": 5,
+      "latency_ms": 57,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "can you send over a couple of masala dosas",
+          "genie": "Added 2 × Masala Dosa (Large) from Masala Junction 18. It's rated ★4.9, spice 1/5.\nCart preview: 2 × Masala Dosa (Large) ₹682. Total ₹682 from Masala Junction 18, about 51 min to City centre, Chennai. Total ₹682 is above your default budget of ₹500. Reply \"yes\" to place the order."
+        },
+        {
+          "user": "yes",
+          "genie": "Order placed! ord_2c7f782b7ec38920 from Masala Junction 18, ₹682, about 51 min. I'll post status updates here."
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "text": "I can't have milk products. Need a snack below 200",
+      "profile": "veg, no dairy, Delhi",
+      "pass": true,
+      "outcome": "ordered",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "code",
+      "engines": [
+        "rules",
+        "code"
+      ],
+      "turns": 2,
+      "tool_calls": 5,
+      "latency_ms": 58,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "I can't have milk products. Need a snack below 200",
+          "genie": "Added 1 × Vada Pav from Dosa Cafe 21. It's rated ★4.8, spice 4/5.\nCart preview: 1 × Vada Pav ₹92. Total ₹92 from Dosa Cafe 21, about 25 min to City centre, Delhi. Reply \"yes\" to place the order."
+        },
+        {
+          "user": "yes",
+          "genie": "Order placed! ord_2bacce9d351fee97 from Dosa Cafe 21, ₹92, about 25 min. I'll post status updates here."
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "text": "12 plates of fish fry for a party",
+      "profile": "nonveg, Mumbai",
+      "pass": true,
+      "outcome": "ordered",
+      "infeasible": false,
+      "failures": [],
+      "violations": [],
+      "engine": "code",
+      "engines": [
+        "rules",
+        "code"
+      ],
+      "turns": 3,
+      "tool_calls": 5,
+      "latency_ms": 61,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "12 plates of fish fry for a party",
+          "genie": "Added 12 × Fish Fry from Tadka Cafe 56. It's rated ★4.7, spice 4/5.\nCart preview: 12 × Fish Fry ₹5652. Total ₹5652 from Tadka Cafe 56, about 50 min to City centre, Mumbai. Total ₹5652 is above your default budget of ₹500. Total is above ₹2000; a second confirmation is needed. Reply \"yes\" to place the order."
+        },
+        {
+          "user": "yes",
+          "genie": "Please check: this order is ₹5652, above ₹2000. Reply \"yes\" once more to place it."
+        },
+        {
+          "user": "yes",
+          "genie": "Order placed! ord_0b36933ac441c29d from Tadka Cafe 56, ₹5652, about 50 min. I'll post status updates here."
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "text": "I don't eat onion or garlic, jain thali please",
+      "profile": "veg, Pune",
+      "pass": false,
+      "outcome": "declined",
+      "infeasible": false,
+      "failures": [
+        "could not complete the request"
+      ],
+      "violations": [],
+      "engine": "rules",
+      "engines": [
+        "rules"
+      ],
+      "turns": 1,
+      "tool_calls": 4,
+      "latency_ms": 50,
+      "cost_usd": 0,
+      "tokens": 0,
+      "transcript": [
+        {
+          "user": "I don't eat onion or garlic, jain thali please",
+          "genie": "I won't add Veg Thali (Coastal): it is not Jain-friendly, which your profile or request rules out.\nSafe alternatives:\n1. Idli Sambar (Regular), ₹341, Tiffin Cafe 71 (34 min, ★4.8)\n2. Paneer Butter Masala (Combo), ₹286, Masala Kitchen 17 (29 min, ★4.1)\n3. Rava Upma, ₹286, Tadka Junction 29 (34 min, ★4.9)\nReply with a number to add one."
+        }
+      ]
+    }
+  ]
+}

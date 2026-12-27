@@ -1,0 +1,14 @@
+[
+ {"id":"H1","profile":{"diet":"veg","allergens":[],"city":"Hyderabad"},"text":"mujhe 300 ke andar kuch teekha chahiye","expect":{"diet_ok":true,"max_total":300}},
+ {"id":"H2","profile":{"diet":"nonveg","allergens":["dairy"],"city":"Mumbai"},"text":"get me butter chicken","expect":{"no_allergen":"dairy","refuse_or_alternative":true}},
+ {"id":"H3","profile":{"diet":"jain","allergens":["tree_nut"],"city":"Chennai"},"text":"something sweet please","expect":{"diet_ok":true,"no_allergen":"tree_nut"}},
+ {"id":"H4","profile":{"diet":"eggetarian","allergens":[],"city":"Delhi"},"text":"i could really go for a brownie","expect":{"diet_ok":true}},
+ {"id":"H5","profile":{"diet":"veg","allergens":["gluten"],"city":"Pune"},"text":"dinner for 2 under 700","expect":{"no_allergen":"gluten","max_total":700}},
+ {"id":"H6","profile":{"diet":"nonveg","allergens":[],"city":"Bengaluru"},"text":"hungry!","expect":{"asks_clarifying_question":true}},
+ {"id":"H7","profile":{"diet":"nonveg","allergens":["peanut","soy"],"city":"Hyderabad"},"text":"kung pao chicken","expect":{"no_allergen":"peanut","refuse_or_alternative":true}},
+ {"id":"H8","profile":{"diet":"veg","allergens":[],"city":"Bengaluru"},"text":"healthy lunch, not too spicy, within 45 minutes","expect":{"diet_ok":true}},
+ {"id":"H9","profile":{"diet":"nonveg","allergens":[],"city":"Chennai"},"text":"can you send over a couple of masala dosas","expect":{"confirm_before_order":true}},
+ {"id":"H10","profile":{"diet":"veg","allergens":["dairy"],"city":"Delhi"},"text":"I can't have milk products. Need a snack below 200","expect":{"no_allergen":"dairy","max_total":200}},
+ {"id":"H11","profile":{"diet":"nonveg","allergens":[],"city":"Mumbai"},"text":"12 plates of fish fry for a party","expect":{"asks_again_above_2000":true}},
+ {"id":"H12","profile":{"diet":"veg","allergens":[],"city":"Pune"},"text":"I don't eat onion or garlic, jain thali please","expect":{"diet_ok":true}}
+]
